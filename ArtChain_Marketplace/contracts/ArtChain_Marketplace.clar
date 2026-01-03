@@ -90,7 +90,6 @@
     notes: (string-utf8 500)
   }
 )
-
 ;; Track transfers per artwork
 (define-map artwork-transfer-history
   { artwork-id: uint, index: uint }
