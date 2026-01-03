@@ -166,7 +166,6 @@
     notes: (string-utf8 500)
   }
 )
-
 ;; Exhibition History
 (define-map exhibitions
   { artwork-id: uint, index: uint }
