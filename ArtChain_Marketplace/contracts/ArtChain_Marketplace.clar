@@ -542,7 +542,6 @@
     (ok new-auction-id)
   )
 )
-
 ;; Place a bid on an auction
 (define-public (place-bid
   (auction-id uint)
