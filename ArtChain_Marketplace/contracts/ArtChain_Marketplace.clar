@@ -321,7 +321,6 @@
     (ok new-artwork-id)
   )
 )
-
 ;; Verify artwork authenticity (by expert verifier)
 (define-public (verify-artwork 
   (artwork-id uint)
