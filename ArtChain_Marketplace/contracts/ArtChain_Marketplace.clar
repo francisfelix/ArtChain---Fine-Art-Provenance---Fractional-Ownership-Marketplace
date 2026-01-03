@@ -713,7 +713,6 @@
     (ok exhibition-idx)
   )
 )
-
 ;; Cancel fixed sale
 (define-public (cancel-fixed-sale (sale-id uint))
   (let
