@@ -401,7 +401,6 @@
         notes: notes
       }
     )
-    
     ;; Update transfer history
     (map-set artwork-transfer-history
       { artwork-id: artwork-id, index: transfer-count }
