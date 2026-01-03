@@ -645,7 +645,6 @@
     )
   )
 )
-
 ;; Add appraisal from expert
 (define-public (add-appraisal
   (artwork-id uint)
