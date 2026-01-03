@@ -495,7 +495,6 @@
     (ok true)
   )
 )
-
 ;; Create an auction
 (define-public (create-auction
   (artwork-id uint)
